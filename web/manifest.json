@@ -1,6 +1,6 @@
 {
-    "name": "snack_hack_app",
-    "short_name": "snack_hack_app",
+    "name": "cafe_manager_lite",
+    "short_name": "cafe_manager_lite",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
