@@ -2,8 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/cafe_manager_lite.iml" filepath="$PROJECT_DIR$/cafe_manager_lite.iml" />
-      <module fileurl="file://$PROJECT_DIR$/android/cafe_manager_lite_android.iml" filepath="$PROJECT_DIR$/android/cafe_manager_lite_android.iml" />
+      <module fileurl="file://$PROJECT_DIR$/short_note_app1.iml" filepath="$PROJECT_DIR$/short_note_app1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/short_note_app1_android.iml" filepath="$PROJECT_DIR$/android/short_note_app1_android.iml" />
     </modules>
   </component>
 </project>

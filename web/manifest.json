@@ -1,6 +1,6 @@
 {
-    "name": "cafe_manager_lite",
-    "short_name": "cafe_manager_lite",
+    "name": "short_note_app1",
+    "short_name": "short_note_app1",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

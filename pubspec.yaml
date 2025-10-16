@@ -1,5 +1,5 @@
-name: cafe_manager_lite
-description: "A new Flutter project."
+name: short_note_app1
+description: "Short Notes Trainer - Master speed note-taking through abbreviation techniques"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -19,7 +19,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.8.1
+  sdk: ^3.9.2
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -34,25 +34,33 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
-
-  # Local Storage - Hive
+  
+  # State management
+  provider: ^6.1.2
+  
+  # Local storage
   hive: ^2.2.3
   hive_flutter: ^1.1.0
-
-  # State Management
-  provider: ^6.1.1
-
-  # PDF Generation
-  pdf: ^3.10.7
-  path_provider: ^2.1.1
-
-  # Utilities
-  intl: ^0.18.1
-  share_plus: ^7.2.1
-  uuid: ^4.2.1
+  path_provider: ^2.1.2
   
-  # Image Picker
-  image_picker: ^1.0.7
+  # Speech recognition
+  speech_to_text: ^7.0.0
+  permission_handler: ^11.3.1
+  
+  # UI and animations
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.2
+  
+  # Utilities
+  intl: ^0.19.0
+  shared_preferences: ^2.2.3
+  image_picker: ^1.1.2
+  
+  # Social authentication
+  sign_in_with_apple: ^6.1.3
+  
+  # Audio playback (simulation mode)
+  # audioplayers: ^6.0.0
 
 dev_dependencies:
   flutter_test:
@@ -64,10 +72,10 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^5.0.0
-
-  # Hive code generation
+  
+  # Code generation
   hive_generator: ^2.0.1
-  build_runner: ^2.4.7
+  build_runner: ^2.4.9
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -81,9 +89,8 @@ flutter:
   uses-material-design: true
 
   # To add assets to your application, add an assets section, like this:
-  # assets:
-  #   - images/a_dot_burr.jpeg
-  #   - images/a_dot_ham.jpeg
+  assets:
+    - assets/audio/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
